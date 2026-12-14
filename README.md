@@ -3,22 +3,26 @@
 My solutions to Data Structures and Algorithms problems in Java.
 I'm currently learning DSA, and this repo tracks my practice and progress.
 
-## Topics
+## Preparation Plan
 
-| Topic | What it covers |
-|---|---|
-| [Array](./Array) | Traversal, prefix sums, subarrays |
-| [String](./String) | String manipulation and pattern problems |
-| [Hashmap](./Hashmap) | Frequency counting and fast lookups |
-| [Two Pointer](./Two_Pointer) | Pair and in-place array problems |
-| [Sliding Window](./SlidingWindow) | Fixed and variable size windows |
-| [Searching and Sorting](./SearchingandSorting) | Binary search and sorting algorithms |
-| [Recursion](./Recursion) | Base cases and recursive thinking |
-| [Backtracking](./Backtracking) | Subsets, permutations, constraint problems |
-| [Linked List](./LinkedList) | Reversal, fast and slow pointers |
-| [Stack and Queue](./StackandQueue) | Stack and queue based problems |
-| [Greedy and Intervals](./Greedy&Intervel) | Greedy choices and interval problems |
-| [Math and Numbers](./Math_Number) | Number theory and math-based problems |
+111 entries, 104 unique problems (some are repeated to practise a second approach).
+
+| Topic | Planned | Focus |
+|---|---|---|
+| [Array](./Array) | 11 | Traversal, Kadane's, prefix sums |
+| [String](./String) | 10 | Palindromes, conversions, matching |
+| [Hashmap](./Hashmap) | 10 | Frequency counting and lookups |
+| [Two Pointer](./Two_Pointer) | 8 | Pairs and in-place operations |
+| [Sliding Window](./SlidingWindow) | 8 | Fixed and variable windows |
+| [Searching and Sorting](./SearchingandSorting) | 14 | Binary search and sorting algorithms |
+| [Recursion](./Recursion) | 7 | Base cases and recursive thinking |
+| [Backtracking](./Backtracking) | 6 | Subsets, permutations, combinations |
+| [Linked List](./LinkedList) | 8 | Reversal, fast and slow pointers |
+| [Stack and Queue](./StackandQueue) | 9 | Design and next greater element |
+| [Greedy and Intervals](./Greedy&Intervel) | 8 | Greedy choices, merging intervals |
+| [Math and Numbers](./Math_Number) | 12 | Primes, digits, powers |
+
+**Next up:** Trees, Heaps, Graphs and Dynamic Programming
 
 ## How to Run
 
